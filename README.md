@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=200&section=header&text=Darwin%20Casta%C3%B1o&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Infrastructure%20%26%20AI&descAlignY=60&descSize=18" alt="Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=200&section=header&text=Darwin%20Casta%C3%B1o&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Infrastructure%20and%20AI&descAlignY=60&descSize=18" alt="Header" />
 
 <a href="https://chewi.dev"><img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer+%C2%B7+TypeScript+%2F+Java+%2F+Python;Infrastructure+that+keeps+AI+running;Agents+%26+automation+in+production;Open+source+%C2%B7+Linux+%C2%B7+Homelab&font=Bangers&center=true&width=780&height=140&color=38bdf8&vCenter=true&size=32&pause=900" alt="Typing" />
 
