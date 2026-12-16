@@ -1,49 +1,48 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d1ea,50:7b2cff,100:ff2e88&height=200&section=header&text=Darwin%20Casta%C3%B1o&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%C2%B7%20Infraestructura%20%C2%B7%20IA&descAlignY=60&descSize=18" alt="Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=200&section=header&text=Darwin%20Casta%C3%B1o&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%C2%B7%20Infrastructure%20%26%20AI%20%2F%20Medell%C3%ADn%2C%20CO&descAlignY=60&descSize=18" alt="Header" />
 
-<a href="https://chewilab.me"><img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer+%C2%B7+TypeScript+%2F+Java+%2F+Python;Infraestructura+que+hace+funcionar+la+IA;Infra+para+IA+en+servidores+reales;Open+source+%C2%B7+Linux+%C2%B7+Homelab&font=Bangers&center=true&width=780&height=140&color=FF2E88&vCenter=true&size=32&pause=900" alt="Typing" />
+<a href="https://chewi.dev"><img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer+%C2%B7+TypeScript+%2F+Java+%2F+Python;Infrastructure+that+keeps+AI+running;Agents+%26+automation+in+production;Open+source+%C2%B7+Linux+%C2%B7+Homelab&font=Bangers&center=true&width=780&height=140&color=38bdf8&vCenter=true&size=32&pause=900" alt="Typing" />
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=darwingtx&style=for-the-badge&color=ff2e88&label=PROFILE%20VIEWS" alt="views" />
-  <a href="https://chewilab.me"><img src="https://img.shields.io/badge/PORTFOLIO-chewilab.me-111111?style=for-the-badge&logo=googlechrome&logoColor=ff2e88" alt="site" /></a>
-  <a href="https://www.linkedin.com/in/darwincastao"><img src="https://img.shields.io/badge/LINKEDIN-Darwin%20Casta%C3%B1o-00d1ea?style=for-the-badge&logo=linkedin&logoColor=111111" alt="linkedin" /></a>
-  <a href="mailto:darwingtx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-darwingtx%40gmail.com-ffe14d?style=for-the-badge&logo=gmail&logoColor=111111" alt="email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=darwingtx&style=for-the-badge&color=1e3a8a&label=PROFILE%20VIEWS" alt="views" />
+  <a href="https://chewi.dev"><img src="https://img.shields.io/badge/PORTFOLIO-chewi.dev-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="site" /></a>
+  <a href="https://www.linkedin.com/in/darwincastao"><img src="https://img.shields.io/badge/LINKEDIN-Darwin%20Casta%C3%B1o-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+  <a href="mailto:darwingtx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-darwingtx%40gmail.com-38bdf8?style=for-the-badge&logo=gmail&logoColor=0f172a" alt="email" /></a>
 </p>
 
 </div>
 
 ---
 
-## <p align="center">🕷️ Sobre mí</p>
+## <p align="center">🕷️ About me</p>
 
 <div align="center">
 
 ```yaml
 name: Darwin David Castaño Hernández
-role: Backend Developer · Infraestructura e IA
+role: Backend Developer · Infrastructure & AI
 location: Medellín, Colombia
-education: Estudiante de último año · Ingeniería Informática · Politécnico Colombiano Jaime Isaza Cadavid
+education: Final-year Computer Engineering student · Politécnico Colombiano Jaime Isaza Cadavid
 focus: |
-  La infraestructura que hace funcionar la IA: servidores, automatización
-  y modelos en producción. Linux a diario y homelab propio para practicarlo.
-research: Semillero SIIC — infraestructura para IA en servidores reales y de bajo costo
+  The infrastructure that keeps AI running: servers, automation and
+  models in production. Linux daily driver, own homelab to practice it.
 currently:
-  - Automatizando go-to-market con agentes de IA (TypeScript)
-  - Operando modelos y agentes de IA en mi homelab
-off_the_clock: [ videojuegos, leer, Linux ricing ]
+  - Automating go-to-market with AI agents (TypeScript)
+  - Operating models and agents in my homelab
+off_the_clock: [ video games, reading, Linux ricing ]
 ```
 
 </div>
 
 ---
 
-## <p align="center">🎨 Multiverso arácnido</p>
+## <p align="center">🎨 Visual system</p>
 
 <p align="center">
-  <i>Esta página comparte el sistema visual de <a href="https://chewilab.me"><strong>chewilab.me</strong></a>:</i><br>
-  📚 cómic · <b>Bangers</b> + <b>Comic Neue</b> · tinta negra sobre papel<br>
-  🕸️ telarañas procedurales · 💥 onomatopeyas al hacer scroll · 🌓 tema claro/oscuro
+  <i>This page shares the visual system of <a href="https://chewi.dev"><strong>chewi.dev</strong></a>:</i><br>
+  📚 comic · <b>Bangers</b> + <b>Comic Neue</b> · ink on paper<br>
+  🕸️ procedural spider webs · 💥 scroll onomatopoeias · 🌓 light/dark theme
 </p>
 
 ---
@@ -51,9 +50,9 @@ off_the_clock: [ videojuegos, leer, Linux ricing ]
 ## <p align="center">🛠️ Stack</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,js,java,python,bash,sql,react,nextjs,astro,spring,nestjs,nodejs&theme=dark&perline=6" alt="Lenguajes y frameworks" /><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mariadb,prisma,docker,kubernetes,aws,gcp,linux,git,nginx,githubactions&theme=dark&perline=6" alt="Datos e infra" /><br>
-  <img src="https://skillicons.dev/icons?i=vscode,arduino,blender,notion,postman&theme=dark&perline=5" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=typescript,js,java,python,bash,sql,react,nextjs,astro,spring,nestjs,nodejs&theme=dark&perline=6" alt="Languages and frameworks" /><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mariadb,prisma,docker,kubernetes,aws,gcp,linux,git,nginx,githubactions&theme=dark&perline=6" alt="Data and infra" /><br>
+  <img src="https://skillicons.dev/icons?i=vscode,arduino,blender,notion,postman&theme=dark&perline=5" alt="Tools" />
 </p>
 
 <p align="center">
@@ -62,16 +61,16 @@ off_the_clock: [ videojuegos, leer, Linux ricing ]
 
 ---
 
-## <p align="center">🚀 Proyectos</p>
+## <p align="center">🚀 Projects</p>
 
 <table align="center">
 <tr>
 <td width="50%" valign="top">
 
 ### 🌱 SmartPot
-`IoT · IA · Hidroponía` · `2024 –`
+`IoT · AI · Hydroponics` · `2024 –`
 
-Sensores ESP32 (temperatura, humedad, luz, pH) → MQTT cifrado → backend Spring Boot → asistente de IA que diagnostica el cultivo y anticipa cuándo regar o ventilar.
+ESP32 sensors (temperature, humidity, light, pH) → encrypted MQTT → Spring Boot backend → AI assistant that diagnoses the crop and anticipates when to water or ventilate.
 
 **Stack:** Spring Boot · Java 21 · React 19 · FastAPI · MQTT · MicroPython · Docker · K8s
 
@@ -81,9 +80,9 @@ Sensores ESP32 (temperatura, humedad, luz, pH) → MQTT cifrado → backend Spri
 <td width="50%" valign="top">
 
 ### 🔗 SynProof
-`🏆 3.er lugar · Hackathon GDC Fusion` · `2025`
+`🏆 3rd place · GDC Fusion Hackathon` · `2025`
 
-Monitoreo de equipos a gran escala sobre la blockchain de Avalanche: los registros viven en smart contracts y nadie puede alterarlos. MVP en 48 h.
+Large-scale device monitoring on Avalanche blockchain: records live in smart contracts and nobody can alter them. MVP in 48 h.
 
 **Stack:** Next.js · TypeScript · Avalanche · Ethers.js · Tailwind
 
@@ -97,7 +96,7 @@ Monitoreo de equipos a gran escala sobre la blockchain de Avalanche: los registr
 ### 🖼️ hypr-wallpaper-picker
 `Linux ricing` · `2026`
 
-Selector de wallpapers online para Hyprland + Noctalia, con previews y tema Material You generado automáticamente con matugen.
+Online wallpaper picker for Hyprland + Noctalia, with previews and an auto-generated Material You theme via matugen.
 
 **Stack:** Python · GTK4 · Bash · ImageMagick · matugen
 
@@ -107,9 +106,9 @@ Selector de wallpapers online para Hyprland + Noctalia, con previews y tema Mate
 <td width="50%" valign="top">
 
 ### ☁️ MLOps
-`Infraestructura` · `2026`
+`Infrastructure` · `2026`
 
-Infraestructura como código con Terraform para desplegar y operar modelos y servicios de IA.
+Infrastructure as code with Terraform to deploy and operate AI models and services.
 
 **Stack:** HCL · Terraform · AWS/GCP
 
@@ -125,16 +124,16 @@ Infraestructura como código con Terraform para desplegar y operar modelos y ser
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=darwingtx&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true&ring_color=ff2e88&icon_color=00d1ea&title_color=ff2e88" alt="Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=ff2e88" alt="Top langs" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=darwingtx&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true&ring_color=38bdf8&icon_color=38bdf8&title_color=38bdf8&text_color=cbd5e1" alt="Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=cbd5e1" alt="Top langs" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=darwingtx&theme=tokyonight&hide_border=true&ring=ff2e88&fire=ffe14d&currStreakLabel=00d1ea&sideLabels=f3efe6&dates=8b949e" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=darwingtx&theme=tokyonight&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b" alt="Streak" />
 
 <br><br>
 
-<img width="100%" src="https://ghchart.rshah.org/ff2e88/darwingtx" alt="Contribuciones del último año" />
+<img width="100%" src="https://ghchart.rshah.org/38bdf8/darwingtx" alt="Last year contributions" />
 
 </div>
 
@@ -148,34 +147,34 @@ Infraestructura como código con Terraform para desplegar y operar modelos y ser
 
 ---
 
-## <p align="center">📝 Últimos proyectos</p>
+## <p align="center">📝 Recent projects</p>
 
 <p align="center">
-  <a href="https://github.com/darwingtx/BomboPush"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darwingtx&repo=BomboPush&theme=tokyonight&hide_border=true&title_color=ff2e88&icon_color=00d1ea" alt="BomboPush" /></a>
-  <a href="https://github.com/darwingtx/hypr-wallpaper-picker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darwingtx&repo=hypr-wallpaper-picker&theme=tokyonight&hide_border=true&title_color=ff2e88&icon_color=00d1ea" alt="hypr-wallpaper-picker" /></a>
+  <a href="https://github.com/darwingtx/BomboPush"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darwingtx&repo=BomboPush&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" alt="BomboPush" /></a>
+  <a href="https://github.com/darwingtx/hypr-wallpaper-picker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darwingtx&repo=hypr-wallpaper-picker&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" alt="hypr-wallpaper-picker" /></a>
 </p>
 
 ---
 
-## <p align="center">🎯 Dónde voy</p>
+## <p align="center">🎯 Where I'm going</p>
 
 <p align="center">
-  <i>Del backend a la infraestructura que hace funcionar la IA.</i><br>
-  ☁️ Operar modelos y agentes en servidores reales, de forma eficiente, segura y a bajo costo<br>
-  🧠 Investigar infraestructura para IA en servidores reales, de forma eficiente y de bajo costo<br>
-  🔐 Mantener un ojo en la ciberseguridad de todo lo que despliego<br>
-  🤝 Contribuir a open source y compartir lo que aprendo
+  <i>From backend to the infrastructure that keeps AI running.</i><br>
+  ☁️ Run models and agents on real servers — efficiently, securely, at low cost<br>
+  🔐 Keep an eye on the security of everything I deploy<br>
+  🧪 Explore AI infrastructure end to end<br>
+  🤝 Contribute to open source and share what I learn
 </p>
 
 ---
 
-## <p align="center">📫 Contacto</p>
+## <p align="center">📫 Contact</p>
 
 <div align="center">
 
-| Plataforma | Enlace |
-|------------|--------|
-| 🌐 Portafolio | [chewilab.me](https://chewilab.me) |
+| Platform | Link |
+|----------|------|
+| 🌐 Portfolio | [chewi.dev](https://chewi.dev) |
 | ✉️ Email | [darwingtx@gmail.com](mailto:darwingtx@gmail.com) |
 | 💼 LinkedIn | [Darwin Castaño](https://www.linkedin.com/in/darwincastao) |
 | 🐙 GitHub | [@darwingtx](https://github.com/darwingtx) |
@@ -188,6 +187,6 @@ Infraestructura como código con Terraform para desplegar y operar modelos y ser
 
 > *“The best way to predict the future is to create it.”* — Peter Drucker
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d1ea,50:7b2cff,100:ff2e88&height=120&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=120&section=footer" alt="footer" />
 
 </div>
