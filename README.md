@@ -138,11 +138,7 @@ Infrastructure as code with Terraform to deploy and operate AI models and servic
 </div>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darwingtx/darwingtx/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darwingtx/darwingtx/output/snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/darwingtx/darwingtx/output/snake.svg" width="100%" />
-  </picture>
+  <img alt="Contribution snake animation" src="https://contribution-snake.vercel.app/api?username=darwingtx&palette=dark" width="100%" />
 </p>
 
 ---
