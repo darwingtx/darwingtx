@@ -32,8 +32,6 @@ More code: <a href="https://github.com/SmartPotTech">SmartPot repos</a> · <a hr
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=17171e&title_color=ff4757&icon_color=ff4757&ring_color=ff4757&text_color=f3efe6&border_color=f3efe6&border_radius=0"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=ffffff&title_color=d0101a&icon_color=d0101a&ring_color=d0101a&text_color=111111&border_color=111111&border_radius=0" alt="Most used languages"></picture>
 </p>
 
-<a href="mailto:darwingtx@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" width="100%" alt="Let's make it real. Open to backend, automation and AI opportunities: darwingtx@gmail.com"></picture></a>
-
 <p align="center">
-<a href="https://chewi.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/darwincastao">LinkedIn</a> · <a href="https://huggingface.co/chewimaster">Hugging Face</a> · <a href="https://x.com/Darwin_gtx">X</a>
+<a href="mailto:darwingtx@gmail.com">darwingtx@gmail.com</a> · <a href="https://chewi.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/darwincastao">LinkedIn</a> · <a href="https://huggingface.co/chewimaster">Hugging Face</a> · <a href="https://x.com/Darwin_gtx">X</a>
 </p>

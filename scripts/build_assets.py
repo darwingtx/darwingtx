@@ -5,7 +5,7 @@
 
 Text becomes outlines because GitHub never loads web fonts inside an <img>.
 """
-import base64, json, math, random, re, urllib.request
+import json, math, random, re, urllib.request
 from pathlib import Path
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
@@ -154,28 +154,27 @@ def panel(w, h, t, shadow, pid):
 
 def hero(mode, t):
     w, h = 986, 466
-    photo = base64.b64encode((SRC / 'avatar.jpg').read_bytes()).decode()
     name = 'Darwin Castaño'
     size, track = 82, 2
     x0 = 265 - BANGERS.width(name, size, track) / 2
     letters = ''.join(l.replace('<path', f'<g class="pop" style="animation-delay:{.5 + i * .09:.2f}s"><path', 1) + '</g>'
                       for i, l in enumerate(BANGERS.letters(name, x0, 188, size, track)))
     legs = ''.join(f'<path d="M0,{y}Q{s * 17},{y - 14 + i * 5} {s * 21},{y + 3 + i * 6}"/>' for s in (-1, 1) for i, y in enumerate((-4, -1, 2, 5)))
+    plate = lambda dx, dy, legs_c, body_c: (f'<g transform="translate({dx} {dy})"><g fill="none" stroke="{legs_c}" stroke-width="2.2" stroke-linecap="round">{legs}</g>'
+        f'<ellipse cy="9" rx="9" ry="12" fill="{body_c}" stroke="{legs_c}" stroke-width="1.5"/><circle cy="-5" r="6.5" fill="{legs_c}"/></g>')
     svg(f'hero-{mode}', 1000, 480, 'Darwin Castaño, Backend Developer, Infrastructure and AI', f'''{panel(w, h, t, t["ink"], "p")}
 <rect x="2" y="2" width="{w}" height="{h}" fill="{t["paper"]}"/>
 <g clip-path="url(#p)"><path d="M560 0H1000V480H700Z" fill="url(#dots)" opacity=".22"/>
-{web(880, 60, 420, t["ink"], .4, 7)}{web(30, 450, 210, t["red"], .6, 21, 10, 5)}</g>
+{web(800, 235, 290, t["ink"], .45, 7)}{web(30, 450, 210, t["red"], .6, 21, 10, 5)}</g>
 <g transform="translate(52 62) rotate(-3)"><rect x="9" y="9" width="530" height="246" rx="20" fill="{t["ink"]}"/>
 <rect width="530" height="246" rx="20" fill="{THEMES["light"]["red"]}"/>
 {COMIC.text("Hello", 265, 54, 58, "#fff", "middle")}{COMIC.text("my name is", 265, 82, 24, "#fff", "middle")}
 <rect y="98" width="530" height="122" fill="#fff"/><g fill="{COAL}">{letters}</g></g>
 <g class="thud" style="animation-delay:1.9s">{sticker("Backend Developer · Infrastructure & AI", 58, 346, 32, YELLOW, COAL, -1, 14)}</g>
 {COMIC.text("Medellín, Colombia  ·  chewi.dev", 62, 425, 25, t["muted"])}
-<g transform="translate(666 106)"><rect x="12" y="12" width="268" height="268" fill="{CYAN}"/><rect x="-12" y="-12" width="268" height="268" fill="{PINK}"/>
-<image width="268" height="268" href="data:image/jpeg;base64,{photo}"/><rect width="268" height="268" fill="none" stroke="{t["ink"]}" stroke-width="3"/></g>
-<g transform="translate(818 74) rotate(10)"><g class="wobble"><rect width="140" height="52" fill="{YELLOW}" stroke="{COAL}" stroke-width="3"/>{BANGERS.text("DEPLOY!", 70, 39, 37, COAL, "middle", 1)}</g></g>
-<g clip-path="url(#p)"><g class="dangle"><path d="M622 -90V312" stroke="{t["ink"]}" stroke-width="2"/><g transform="translate(622 320)"><g fill="none" stroke="{t["ink"]}" stroke-width="2.5" stroke-linecap="round">{legs}</g>
-<ellipse cy="9" rx="9" ry="12" fill="{t["red"]}" stroke="{t["ink"]}" stroke-width="2"/><circle cy="-5" r="6.5" fill="{t["ink"]}"/></g></g></g>
+<g transform="translate(812 52) rotate(10)"><g class="wobble"><rect width="140" height="52" fill="{YELLOW}" stroke="{COAL}" stroke-width="3"/>{BANGERS.text("DEPLOY!", 70, 39, 37, COAL, "middle", 1)}</g></g>
+<g clip-path="url(#p)"><g class="dangle"><path d="M800 -90V200" stroke="{t["ink"]}" stroke-width="3"/><g transform="translate(800 215) scale(4)">
+{plate(1.5, 1.2, CYAN, CYAN)}{plate(-1.5, -1.2, PINK, PINK)}{plate(0, 0, t["ink"], t["red"])}</g></g></g>
 <rect x="2" y="2" width="{w}" height="{h}" fill="none" stroke="{t["ink"]}" stroke-width="4"/>''')
 
 
@@ -238,17 +237,6 @@ def skills(mode, t, icon):
     svg(f'skills-{mode}', 1000, y - 14, 'Skills', body)
 
 
-def contact(mode, t):
-    svg(f'contact-{mode}', 1000, 330, "Let's make it real: darwingtx@gmail.com", f'''{panel(986, 316, t, t["red"], "p")}
-<rect x="2" y="2" width="986" height="316" fill="{t["paper"]}"/>
-<g clip-path="url(#p)">{web(495, 160, 560, t["ink"], .28, 1, 16, 9, True)}</g>
-{misprint("Let's make it real", 495, 130, 98, t["ink"], "middle")}
-{COMIC.text("Open to backend, automation and AI opportunities.", 495, 178, 26, t["muted"], "middle")}
-<rect x="303" y="217" width="396" height="66" fill="{t["ink"]}"/><rect x="295" y="209" width="396" height="66" fill="{YELLOW}" stroke="{COAL}" stroke-width="3"/>
-{BANGERS.text("darwingtx@gmail.com", 493, 254, 36, COAL, "middle", 1)}
-<rect x="2" y="2" width="986" height="316" fill="none" stroke="{t["ink"]}" stroke-width="4"/>''')
-
-
 if __name__ == '__main__':
     icon = icons()
     for mode, t in THEMES.items():
@@ -258,4 +246,3 @@ if __name__ == '__main__':
         for i, p in enumerate(PROJECTS):
             card(mode, t, p, i)
         skills(mode, t, icon)
-        contact(mode, t)
