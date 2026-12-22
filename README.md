@@ -1,4 +1,4 @@
-<a href="https://chewi.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hello, my name is Darwin Castaño. Backend Developer, Infrastructure and AI. Medellín, Colombia."></picture></a>
+<a href="https://chewi.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg"><img src="assets/cover-light.svg" width="100%" alt="Hello, my name is Darwin Castaño. Backend Developer, Infrastructure and AI. Medellín, Colombia."></picture></a>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" width="100%" alt="About me"></picture></h2>
 

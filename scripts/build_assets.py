@@ -162,7 +162,7 @@ def hero(mode, t):
     legs = ''.join(f'<path d="M0,{y}Q{s * 17},{y - 14 + i * 5} {s * 21},{y + 3 + i * 6}"/>' for s in (-1, 1) for i, y in enumerate((-4, -1, 2, 5)))
     plate = lambda dx, dy, legs_c, body_c: (f'<g transform="translate({dx} {dy})"><g fill="none" stroke="{legs_c}" stroke-width="2.2" stroke-linecap="round">{legs}</g>'
         f'<ellipse cy="9" rx="9" ry="12" fill="{body_c}" stroke="{legs_c}" stroke-width="1.5"/><circle cy="-5" r="6.5" fill="{legs_c}"/></g>')
-    svg(f'hero-{mode}', 1000, 480, 'Darwin Castaño, Backend Developer, Infrastructure and AI', f'''{panel(w, h, t, t["ink"], "p")}
+    svg(f'cover-{mode}', 1000, 480, 'Darwin Castaño, Backend Developer, Infrastructure and AI', f'''{panel(w, h, t, t["ink"], "p")}
 <rect x="2" y="2" width="{w}" height="{h}" fill="{t["paper"]}"/>
 <g clip-path="url(#p)"><path d="M560 0H1000V480H700Z" fill="url(#dots)" opacity=".22"/>
 {web(800, 235, 290, t["ink"], .45, 7)}{web(30, 450, 210, t["red"], .6, 21, 10, 5)}</g>
