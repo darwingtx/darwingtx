@@ -1,188 +1,39 @@
-<div align="center">
+<a href="https://chewi.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hello, my name is Darwin Castaño. Backend Developer, Infrastructure and AI. Medellín, Colombia."></picture></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=200&section=header&text=Darwin%20Casta%C3%B1o&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Infrastructure%20and%20AI&descAlignY=60&descSize=18" alt="Header" />
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" width="100%" alt="About me"></picture></h2>
 
-<a href="https://chewi.dev"><img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer+%C2%B7+TypeScript+%2F+Java+%2F+Python;Infrastructure+that+keeps+AI+running;Agents+%26+automation+in+production;Open+source+%C2%B7+Linux+%C2%B7+Homelab&font=Bangers&center=true&width=780&height=140&color=38bdf8&vCenter=true&size=32&pause=900" alt="Typing" />
+I'm a backend developer at Calenardhon, where I automate go-to-market work with AI agents in TypeScript. I'm also in my final year of Computer Engineering at Politécnico Colombiano Jaime Isaza Cadavid.
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=darwingtx&style=for-the-badge&color=1e3a8a&label=PROFILE%20VIEWS" alt="views" />
-  <a href="https://chewi.dev"><img src="https://img.shields.io/badge/PORTFOLIO-chewi.dev-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="site" /></a>
-  <a href="https://www.linkedin.com/in/darwincastao"><img src="https://img.shields.io/badge/LINKEDIN-Darwin%20Casta%C3%B1o-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-  <a href="mailto:darwingtx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-darwingtx%40gmail.com-38bdf8?style=for-the-badge&logo=gmail&logoColor=0f172a" alt="email" /></a>
-</p>
+What I care about most is **the infrastructure that makes AI work**: deploying, automating and operating models and agents on real servers, securely and at low cost. I use Linux every day and practice all of this in my own homelab.
 
-</div>
-
----
-
-## <p align="center">🕷️ About me</p>
-
-<div align="center">
-
-```yaml
-name: Darwin David Castaño Hernández
-role: Backend Developer · Infrastructure & AI
-location: Medellín, Colombia
-education: Final-year Computer Engineering student · Politécnico Colombiano Jaime Isaza Cadavid
-focus: |
-  The infrastructure that keeps AI running: servers, automation and
-  models in production. Linux daily driver, own homelab to practice it.
-currently:
-  - Automating go-to-market with AI agents (TypeScript)
-  - Operating models and agents in my homelab
-off_the_clock: [ video games, reading, Linux ricing ]
-```
-
-</div>
-
----
-
-## <p align="center">🎨 Visual system</p>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.svg"><img src="assets/title-projects-light.svg" width="100%" alt="Projects"></picture></h2>
 
 <p align="center">
-  <i>This page shares the visual system of <a href="https://chewi.dev"><strong>chewi.dev</strong></a>:</i><br>
-  📚 comic · <b>Bangers</b> + <b>Comic Neue</b> · ink on paper<br>
-  🕸️ procedural spider webs · 💥 scroll onomatopoeias · 🌓 light/dark theme
-</p>
-
----
-
-## <p align="center">🛠️ Stack</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,js,java,python,bash,sql,react,nextjs,astro,spring,nestjs,nodejs&theme=dark&perline=6" alt="Languages and frameworks" /><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mariadb,prisma,docker,kubernetes,aws,gcp,linux,git,nginx,githubactions&theme=dark&perline=6" alt="Data and infra" /><br>
-  <img src="https://skillicons.dev/icons?i=vscode,arduino,blender,notion,postman&theme=dark&perline=5" alt="Tools" />
+<a href="https://smartpot.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-smartpot-dark.svg"><img src="assets/card-smartpot-light.svg" width="400" alt="SmartPot: IoT and AI for hydroponic crops"></picture></a>
+<a href="https://github.com/darwingtx/SynProof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-synproof-dark.svg"><img src="assets/card-synproof-light.svg" width="400" alt="SynProof: tamper-proof machine records on Avalanche, 3rd place at GDC Fusion Hackathon"></picture></a>
+<a href="https://github.com/darwingtx/LeetCodeStreak-API"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leetcode-streak-dark.svg"><img src="assets/card-leetcode-streak-light.svg" width="400" alt="LeetCode Streak: API and mobile app with time zone aware streaks"></picture></a>
+<a href="https://github.com/darwingtx/hypr-wallpaper-picker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hypr-wallpaper-picker-dark.svg"><img src="assets/card-hypr-wallpaper-picker-light.svg" width="400" alt="Hypr Wallpaper Picker: GTK4 wallpaper gallery for Hyprland"></picture></a>
 </p>
 
 <p align="center">
-  <code>RAG</code> · <code>MCP</code> · <code>n8n</code> · <code>Claude Code</code> · <code>Agentic AI</code> · <code>MQTT</code> · <code>GTK4</code> · <code>Cloudflare Tunnel</code>
+More code: <a href="https://github.com/SmartPotTech">SmartPot repos</a> · <a href="https://github.com/darwingtx/LeetCodeStreak-Fronted-Mobile">LeetCode Streak app</a> · <a href="https://github.com/darwingtx/MLOps">MLOps with Terraform</a> · <a href="https://github.com/darwingtx/portfolio">chewi.dev source</a>
 </p>
 
----
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-skills-dark.svg"><img src="assets/title-skills-light.svg" width="100%" alt="Skills"></picture></h2>
 
-## <p align="center">🚀 Projects</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Java, Python, SQL, MicroPython, Bash. AI and automation: Claude Code, MCP, n8n, RAG, AnythingLLM, llama.cpp. Backend: NestJS, Spring Boot, FastAPI, Node.js, GraphQL, MQTT. Frontend: React, React Native, Next.js, Astro, Tailwind CSS, GTK4. Cloud and infra: Linux, Docker, Kubernetes, Terraform, AWS, Google Cloud, Cloudflare Tunnel, GitHub Actions. Databases: PostgreSQL, MongoDB, MariaDB, Oracle, Prisma, Firestore."></picture>
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-activity-dark.svg"><img src="assets/title-activity-light.svg" width="100%" alt="Activity"></picture></h2>
 
-### 🌱 SmartPot
-`IoT · AI · Hydroponics` · `2024 –`
-
-ESP32 sensors (temperature, humidity, light, pH) → encrypted MQTT → Spring Boot backend → AI assistant that diagnoses the crop and anticipates when to water or ventilate.
-
-**Stack:** Spring Boot · Java 21 · React 19 · FastAPI · MQTT · MicroPython · Docker · K8s
-
-[🌐 smartpot.app](https://smartpot.app) · [📦 Repos](https://github.com/SmartPotTech)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔗 SynProof
-`🏆 3rd place · GDC Fusion Hackathon` · `2025`
-
-Large-scale device monitoring on Avalanche blockchain: records live in smart contracts and nobody can alter them. MVP in 48 h.
-
-**Stack:** Next.js · TypeScript · Avalanche · Ethers.js · Tailwind
-
-[📦 Repo](https://github.com/darwingtx/SynProof)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🖼️ hypr-wallpaper-picker
-`Linux ricing` · `2026`
-
-Online wallpaper picker for Hyprland + Noctalia, with previews and an auto-generated Material You theme via matugen.
-
-**Stack:** Python · GTK4 · Bash · ImageMagick · matugen
-
-[📦 Repo](https://github.com/darwingtx/hypr-wallpaper-picker)
-
-</td>
-<td width="50%" valign="top">
-
-### ☁️ MLOps
-`Infrastructure` · `2026`
-
-Infrastructure as code with Terraform to deploy and operate AI models and services.
-
-**Stack:** HCL · Terraform · AWS/GCP
-
-[📦 Repo](https://github.com/darwingtx/MLOps)
-
-</td>
-</tr>
-</table>
-
----
-
-## <p align="center">📊 Stats</p>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=darwingtx&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true&ring_color=38bdf8&icon_color=38bdf8&title_color=38bdf8&text_color=cbd5e1" alt="Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=cbd5e1" alt="Top langs" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=darwingtx&theme=tokyonight&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b" alt="Streak" />
-
-<br><br>
-
-<img width="100%" src="https://ghchart.rshah.org/38bdf8/darwingtx" alt="Last year contributions" />
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darwingtx/darwingtx/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/darwingtx/darwingtx/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions from the last year"></picture>
 
 <p align="center">
-  <img alt="Contribution snake animation" src="https://contribution-snake.vercel.app/api?username=darwingtx&palette=dark" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=darwingtx&show_icons=true&include_all_commits=true&bg_color=17171e&title_color=ff4757&icon_color=ff4757&ring_color=ff4757&text_color=f3efe6&border_color=f3efe6&border_radius=0"><img height="170" src="https://github-readme-stats.vercel.app/api?username=darwingtx&show_icons=true&include_all_commits=true&bg_color=ffffff&title_color=d0101a&icon_color=d0101a&ring_color=d0101a&text_color=111111&border_color=111111&border_radius=0" alt="GitHub stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=17171e&title_color=ff4757&icon_color=ff4757&ring_color=ff4757&text_color=f3efe6&border_color=f3efe6&border_radius=0"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=ffffff&title_color=d0101a&icon_color=d0101a&ring_color=d0101a&text_color=111111&border_color=111111&border_radius=0" alt="Most used languages"></picture>
 </p>
 
----
-
-## <p align="center">📝 Recent projects</p>
+<a href="mailto:darwingtx@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" width="100%" alt="Let's make it real. Open to backend, automation and AI opportunities: darwingtx@gmail.com"></picture></a>
 
 <p align="center">
-  <a href="https://github.com/darwingtx/BomboPush"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darwingtx&repo=BomboPush&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" alt="BomboPush" /></a>
-  <a href="https://github.com/darwingtx/hypr-wallpaper-picker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darwingtx&repo=hypr-wallpaper-picker&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" alt="hypr-wallpaper-picker" /></a>
+<a href="https://chewi.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/darwincastao">LinkedIn</a> · <a href="https://huggingface.co/chewimaster">Hugging Face</a> · <a href="https://x.com/Darwin_gtx">X</a>
 </p>
-
----
-
-## <p align="center">🎯 Where I'm going</p>
-
-<p align="center">
-  <i>From backend to the infrastructure that keeps AI running.</i><br>
-  ☁️ Run models and agents on real servers — efficiently, securely, at low cost<br>
-  🔐 Keep an eye on the security of everything I deploy<br>
-  🧪 Explore AI infrastructure end to end<br>
-  🤝 Contribute to open source and share what I learn
-</p>
-
----
-
-## <p align="center">📫 Contact</p>
-
-<div align="center">
-
-| Platform | Link |
-|----------|------|
-| 🌐 Portfolio | [chewi.dev](https://chewi.dev) |
-| ✉️ Email | [darwingtx@gmail.com](mailto:darwingtx@gmail.com) |
-| 💼 LinkedIn | [Darwin Castaño](https://www.linkedin.com/in/darwincastao) |
-| 🐙 GitHub | [@darwingtx](https://github.com/darwingtx) |
-| 🤗 Hugging Face | [@chewimaster](https://huggingface.co/chewimaster) |
-| 🐦 X / Twitter | [@Darwin_gtx](https://x.com/Darwin_gtx) |
-
-</div>
-
-<div align="center">
-
-> *“The best way to predict the future is to create it.”* — Peter Drucker
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=120&section=footer" alt="footer" />
-
-</div>
