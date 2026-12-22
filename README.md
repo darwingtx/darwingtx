@@ -27,10 +27,7 @@ More code: <a href="https://github.com/SmartPotTech">SmartPot repos</a> · <a hr
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darwingtx/darwingtx/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/darwingtx/darwingtx/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions from the last year"></picture>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=darwingtx&show_icons=true&include_all_commits=true&bg_color=17171e&title_color=ff4757&icon_color=ff4757&ring_color=ff4757&text_color=f3efe6&border_color=f3efe6&border_radius=0"><img height="170" src="https://github-readme-stats.vercel.app/api?username=darwingtx&show_icons=true&include_all_commits=true&bg_color=ffffff&title_color=d0101a&icon_color=d0101a&ring_color=d0101a&text_color=111111&border_color=111111&border_radius=0" alt="GitHub stats"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=17171e&title_color=ff4757&icon_color=ff4757&ring_color=ff4757&text_color=f3efe6&border_color=f3efe6&border_radius=0"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darwingtx&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=ffffff&title_color=d0101a&icon_color=d0101a&ring_color=d0101a&text_color=111111&border_color=111111&border_radius=0" alt="Most used languages"></picture>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darwingtx/darwingtx/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/darwingtx/darwingtx/output/stats-light.svg" width="100%" alt="GitHub stats and most used languages"></picture>
 
 <p align="center">
 <a href="mailto:darwingtx@gmail.com">darwingtx@gmail.com</a> · <a href="https://chewi.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/darwincastao">LinkedIn</a> · <a href="https://huggingface.co/chewimaster">Hugging Face</a> · <a href="https://x.com/Darwin_gtx">X</a>
